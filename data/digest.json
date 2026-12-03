@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-11-05T13:51:42Z",
+  "generatedAt": "2026-12-03T06:02:29Z",
   "items": [
     {
-      "title": "GPT-6.1 Terra Released: New Visual Reasoning & Computer Use Capabilities",
-      "why": "This new OpenAI model with enhanced visual reasoning and computer interaction capabilities signals important advancements for AI development."
+      "title": "ty 1.0 Python Type Checker",
+      "why": "Astral's fast type checker has hit 1.0 and is now recommended for production use."
     },
     {
-      "title": "ChatGPT Accounts Vulnerability: How Hackers Took Control",
-      "why": "Understanding security vulnerabilities in major AI platforms is crucial for engineers designing and securing AI-powered systems."
+      "title": "AWS Makes Anthropic Claude Available On-Premises",
+      "why": "It brings managed AI infrastructure directly into customer data centers for the first time."
     },
     {
-      "title": "LLMs Interpret and Encode Neural Network Weights & Complex Systems",
-      "why": "Recent research demonstrates LLMs' novel ability to understand and embed complex computational logic directly within their neural network weights, opening new avenues for AI."
+      "title": "GLM-5.4 Loop Transformer Model",
+      "why": "It introduces a novel looped transformer architecture geared toward generalized coding tasks."
     },
     {
-      "title": "Open Source AI Boom: Understanding Value Capture and Profitability",
-      "why": "As open-source AI models gain traction, understanding their economic landscape and how companies capture value is vital for strategy and development."
+      "title": "Measuring the Blast Radius of Library Changes",
+      "why": "It provides a robust methodology for analyzing proposed API modifications against consumer references."
     },
     {
-      "title": "Netflix Integrates Foundation Models for Personalized Recommendations",
-      "why": "This provides practical, large-scale insights into deploying advanced AI models for personalization, a common challenge in real-world applications."
+      "title": "Datasette 1.0 Alpha Updates with Large CSV Imports",
+      "why": "It introduces major data ingestion features and relationship management tools for lightweight databases."
     }
   ]
 }
