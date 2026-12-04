@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-03T06:02:29Z",
+  "generatedAt": "2026-12-04T14:11:56Z",
   "items": [
     {
-      "title": "ty 1.0 Python Type Checker",
-      "why": "Astral's fast type checker has hit 1.0 and is now recommended for production use."
+      "title": "ty 1.0",
+      "why": "Astral's fast Python type checker has hit version 1.0 and is now officially recommended for production use."
     },
     {
-      "title": "AWS Makes Anthropic Claude Available On-Premises",
-      "why": "It brings managed AI infrastructure directly into customer data centers for the first time."
+      "title": "GLM-5.4: First Loop Transformer",
+      "why": "This release introduces a novel looped transformer architecture aimed at generalized coding capabilities."
     },
     {
-      "title": "GLM-5.4 Loop Transformer Model",
-      "why": "It introduces a novel looped transformer architecture geared toward generalized coding tasks."
+      "title": "Datasette 1.0 Alpha Updates and Charts",
+      "why": "Recent feature rollouts for Datasette bring powerful new table creation, relationship handling, and native charting."
     },
     {
-      "title": "Measuring the Blast Radius of Library Changes",
-      "why": "It provides a robust methodology for analyzing proposed API modifications against consumer references."
+      "title": "Measuring Library Blast Radius Beyond API Compatibility",
+      "why": "This engineering deep dive explores how to effectively analyze the downstream impact of proposed code changes."
     },
     {
-      "title": "Datasette 1.0 Alpha Updates with Large CSV Imports",
-      "why": "It introduces major data ingestion features and relationship management tools for lightweight databases."
+      "title": "Single-tenant Titus: VM-level Isolation at Netflix",
+      "why": "It details how Netflix achieves robust container platform security and high-performance isolation at scale."
     }
   ]
 }
