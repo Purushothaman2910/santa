@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-04T14:11:56Z",
+  "generatedAt": "2026-12-05T15:03:10Z",
   "items": [
     {
-      "title": "ty 1.0",
-      "why": "Astral's fast Python type checker has hit version 1.0 and is now officially recommended for production use."
+      "title": "ty 1.0: Astral's Fast Python Type Checker",
+      "why": "It introduces a production-ready, high-performance type checker for Python from the creators of Ruff."
     },
     {
-      "title": "GLM-5.4: First Loop Transformer",
-      "why": "This release introduces a novel looped transformer architecture aimed at generalized coding capabilities."
+      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
+      "why": "It offers an official, efficient utility for handling remote synchronization and backups of SQLite databases."
     },
     {
-      "title": "Datasette 1.0 Alpha Updates and Charts",
-      "why": "Recent feature rollouts for Datasette bring powerful new table creation, relationship handling, and native charting."
+      "title": "Three LLM Inflection Points in Twelve Months",
+      "why": "It provides a valuable architectural retrospective on how rapidly coding agents and LLM capabilities have evolved."
     },
     {
-      "title": "Measuring Library Blast Radius Beyond API Compatibility",
-      "why": "This engineering deep dive explores how to effectively analyze the downstream impact of proposed code changes."
+      "title": "Beyond API Compatibility: Measuring the Blast Radius of Library Changes",
+      "why": "It details practical engineering techniques for assessing the real-world impact of dependency and library updates."
     },
     {
-      "title": "Single-tenant Titus: VM-level Isolation at Netflix",
-      "why": "It details how Netflix achieves robust container platform security and high-performance isolation at scale."
+      "title": "Single-tenant Titus: VM-Level Isolation on a Multi-Tenant Container Platform",
+      "why": "It shares advanced infrastructure patterns from Netflix for balancing strong isolation with multi-tenant efficiency."
     }
   ]
 }
