@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-05T15:03:10Z",
+  "generatedAt": "2026-12-06T15:03:09Z",
   "items": [
     {
-      "title": "ty 1.0: Astral's Fast Python Type Checker",
-      "why": "It introduces a production-ready, high-performance type checker for Python from the creators of Ruff."
+      "title": "ty 1.0: Astral's Fast Type Checker for Python",
+      "why": "Astral's fast Python type checker hitting 1.0 provides software engineers with a high-performance, production-ready tool for static analysis."
     },
     {
-      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-      "why": "It offers an official, efficient utility for handling remote synchronization and backups of SQLite databases."
+      "title": "Datasette Agent: AI Assistant for SQLite",
+      "why": "It introduces a practical open-source pattern for combining local LLM tooling with structured SQLite data analysis."
     },
     {
-      "title": "Three LLM Inflection Points in Twelve Months",
-      "why": "It provides a valuable architectural retrospective on how rapidly coding agents and LLM capabilities have evolved."
+      "title": "Datasette 1.0 Alpha Releases Bring Many-to-Many Relationships and Large CSV Imports",
+      "why": "These core data management updates significantly expand the capabilities of Datasette for handling complex datasets locally."
     },
     {
-      "title": "Beyond API Compatibility: Measuring the Blast Radius of Library Changes",
-      "why": "It details practical engineering techniques for assessing the real-world impact of dependency and library updates."
+      "title": "sqlite3_rsync: Database Remote-Copy Tool for SQLite",
+      "why": "It offers systems engineers an official, low-level utility for efficient remote synchronization of SQLite databases."
     },
     {
-      "title": "Single-tenant Titus: VM-Level Isolation on a Multi-Tenant Container Platform",
-      "why": "It shares advanced infrastructure patterns from Netflix for balancing strong isolation with multi-tenant efficiency."
+      "title": "OpenAI and Anthropic Issue Joint Warning on Cryptography Vulnerabilities",
+      "why": "This highlights critical, newly discovered risks in internet cryptography that backend and security engineers need to monitor."
     }
   ]
 }
