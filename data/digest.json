@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-06T15:03:09Z",
+  "generatedAt": "2026-12-07T18:10:43Z",
   "items": [
     {
-      "title": "ty 1.0: Astral's Fast Type Checker for Python",
-      "why": "Astral's fast Python type checker hitting 1.0 provides software engineers with a high-performance, production-ready tool for static analysis."
+      "title": "LLM UI Smells & How to Avoid Them",
+      "why": "Helps developers spot and eliminate common, low-quality patterns in AI-generated interfaces and text."
     },
     {
-      "title": "Datasette Agent: AI Assistant for SQLite",
-      "why": "It introduces a practical open-source pattern for combining local LLM tooling with structured SQLite data analysis."
+      "title": "ty 1.0",
+      "why": "Astral's fast Python type checker hitting 1.0 makes it a major new production-ready tool for the Python ecosystem."
     },
     {
-      "title": "Datasette 1.0 Alpha Releases Bring Many-to-Many Relationships and Large CSV Imports",
-      "why": "These core data management updates significantly expand the capabilities of Datasette for handling complex datasets locally."
+      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
+      "why": "Provides engineers with a native, experimental utility for efficiently replicating SQLite databases."
     },
     {
-      "title": "sqlite3_rsync: Database Remote-Copy Tool for SQLite",
-      "why": "It offers systems engineers an official, low-level utility for efficient remote synchronization of SQLite databases."
+      "title": "Code-driven AI illustrations are more useful than static images",
+      "why": "Highlights how frontier text models excel at visual reasoning and generation through code output rather than traditional image diffusion."
     },
     {
-      "title": "OpenAI and Anthropic Issue Joint Warning on Cryptography Vulnerabilities",
-      "why": "This highlights critical, newly discovered risks in internet cryptography that backend and security engineers need to monitor."
+      "title": "Beyond API Compatibility: Measuring the Blast Radius of Library Changes",
+      "why": "Introduces robust engineering practices for analyzing the downstream impact of code changes across dependent repositories."
     }
   ]
 }
