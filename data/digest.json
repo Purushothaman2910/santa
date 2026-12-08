@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-07T18:10:43Z",
+  "generatedAt": "2026-12-08T17:32:16Z",
   "items": [
     {
+      "title": "ty 1.0: Astral's Fast Type Checker for Python",
+      "why": "Astral's fast Python type checker has hit 1.0 and is now recommended for production use, offering a significant speedup for Python developers."
+    },
+    {
       "title": "LLM UI Smells & How to Avoid Them",
-      "why": "Helps developers spot and eliminate common, low-quality patterns in AI-generated interfaces and text."
+      "why": "This guide helps software engineers identify and eliminate common anti-patterns and stylistic 'smells' in LLM-generated text interfaces."
     },
     {
-      "title": "ty 1.0",
-      "why": "Astral's fast Python type checker hitting 1.0 makes it a major new production-ready tool for the Python ecosystem."
+      "title": "LLM CLI Tool with Reasoning and Datasette Integration",
+      "why": "This tooling update expands local AI workflows by adding reasoning capabilities and seamless integration with SQLite databases."
     },
     {
-      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-      "why": "Provides engineers with a native, experimental utility for efficiently replicating SQLite databases."
+      "title": "Cohere Transcribe 2 Release",
+      "why": "Cohere's new Apache 2.0 speech-to-text models provide developers with robust open-licensed options for live transcription web apps."
     },
     {
-      "title": "Code-driven AI illustrations are more useful than static images",
-      "why": "Highlights how frontier text models excel at visual reasoning and generation through code output rather than traditional image diffusion."
-    },
-    {
-      "title": "Beyond API Compatibility: Measuring the Blast Radius of Library Changes",
-      "why": "Introduces robust engineering practices for analyzing the downstream impact of code changes across dependent repositories."
+      "title": "Beyond API Compatibility: Measuring the Blast Radius",
+      "why": "This engineering deep-dive explores how to build tools that accurately predict the downstream impact of library and API changes."
     }
   ]
 }
