@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-08T17:32:16Z",
+  "generatedAt": "2026-12-09T19:50:27Z",
   "items": [
     {
-      "title": "ty 1.0: Astral's Fast Type Checker for Python",
-      "why": "Astral's fast Python type checker has hit 1.0 and is now recommended for production use, offering a significant speedup for Python developers."
+      "title": "ty 1.0: Astral's fast Python type checker",
+      "why": "Astral's production-ready type checker offers a major performance boost for Python codebases and developer tooling."
     },
     {
-      "title": "LLM UI Smells & How to Avoid Them",
-      "why": "This guide helps software engineers identify and eliminate common anti-patterns and stylistic 'smells' in LLM-generated text interfaces."
+      "title": "Earshot: On-device speech-to-text",
+      "why": "It showcases practical local AI deployment for real-time audio transcription without sending data to the cloud."
     },
     {
-      "title": "LLM CLI Tool with Reasoning and Datasette Integration",
-      "why": "This tooling update expands local AI workflows by adding reasoning capabilities and seamless integration with SQLite databases."
+      "title": "LLM UI Smells and How to Avoid Them",
+      "why": "It offers valuable practical insights into identifying and cleaning up telltale patterns of AI-generated code and text."
     },
     {
-      "title": "Cohere Transcribe 2 Release",
-      "why": "Cohere's new Apache 2.0 speech-to-text models provide developers with robust open-licensed options for live transcription web apps."
+      "title": "Beyond API Compatibility: Measuring Library Change Blast Radius",
+      "why": "It provides a robust architectural approach for safely managing dependency updates and preventing downstream regressions in large systems."
     },
     {
-      "title": "Beyond API Compatibility: Measuring the Blast Radius",
-      "why": "This engineering deep-dive explores how to build tools that accurately predict the downstream impact of library and API changes."
+      "title": "Single-tenant Titus: VM-level isolation on Netflix's container platform",
+      "why": "It highlights advanced systems engineering for combining the speed of containers with the security isolation of VMs at massive scale."
     }
   ]
 }
