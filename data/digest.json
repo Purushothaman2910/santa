@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-09T19:50:27Z",
+  "generatedAt": "2026-12-10T21:49:02Z",
   "items": [
     {
-      "title": "ty 1.0: Astral's fast Python type checker",
-      "why": "Astral's production-ready type checker offers a major performance boost for Python codebases and developer tooling."
+      "title": "Running local LLMs like Qwen inside Datasette",
+      "why": "It shows practical local AI integration for data analysis workflows using open-source tools."
     },
     {
-      "title": "Earshot: On-device speech-to-text",
-      "why": "It showcases practical local AI deployment for real-time audio transcription without sending data to the cloud."
+      "title": "Earshot: Speech to text that stays on your device",
+      "why": "It highlights local privacy-first speech recognition pipelines useful for local-first software engineers."
     },
     {
-      "title": "LLM UI Smells and How to Avoid Them",
-      "why": "It offers valuable practical insights into identifying and cleaning up telltale patterns of AI-generated code and text."
+      "title": "LLM UI Smells & How to Avoid Them",
+      "why": "It helps developers design cleaner, less repetitive user interfaces for generative AI applications."
     },
     {
       "title": "Beyond API Compatibility: Measuring Library Change Blast Radius",
-      "why": "It provides a robust architectural approach for safely managing dependency updates and preventing downstream regressions in large systems."
+      "why": "It provides advanced engineering techniques for safely managing dependency changes in large ecosystems."
     },
     {
-      "title": "Single-tenant Titus: VM-level isolation on Netflix's container platform",
-      "why": "It highlights advanced systems engineering for combining the speed of containers with the security isolation of VMs at massive scale."
+      "title": "Single-tenant Titus: VM-level isolation on container platforms",
+      "why": "It offers deep architectural insights into scaling secure multi-tenant infrastructure workloads."
     }
   ]
 }
