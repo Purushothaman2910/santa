@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-11T22:44:56Z",
+  "generatedAt": "2026-12-12T21:25:58Z",
   "items": [
     {
       "title": "Unpatched critical vulnerabilities in orjson",
-      "why": "Crucial security advisory for Python and C developers using the orjson parsing library."
+      "why": "It highlights serious security flaws discovered in a widely used Python JSON parsing library that engineers need to be aware of."
     },
     {
-      "title": "Running local LLMs inside Datasette",
-      "why": "Demonstrates practical local AI integration and custom app building using open-source models."
+      "title": "Running local LLMs like Qwen inside Datasette",
+      "why": "It demonstrates practical local AI integration for data analysis workflows using new plugin tooling."
     },
     {
-      "title": "LLM UI Smells and How to Avoid Them",
-      "why": "Provides practical design patterns to improve the user experience of AI-driven applications."
+      "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
+      "why": "It offers valuable engineering insights into scaling and unifying modern machine learning infrastructure at enterprise level."
     },
     {
-      "title": "Inference in Netflix\u2019s Model Serving",
-      "why": "Offers architectural insights into scaling machine learning and LLM inference in production."
+      "title": "Beyond API Compatibility: Measuring the Blast Radius of Library Changes",
+      "why": "It presents a sophisticated tooling approach to safely managing dependency updates and preventing breaking changes in large codebases."
     },
     {
-      "title": "Measuring the Blast Radius of Library Changes",
-      "why": "Explores tooling and strategies for safely managing large-scale software dependencies and APIs."
+      "title": "Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale",
+      "why": "It provides a blueprint for tackling complex system observability using knowledge graphs for massive distributed architectures."
     }
   ]
 }
