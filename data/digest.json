@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-12T21:25:58Z",
+  "generatedAt": "2026-12-13T20:45:49Z",
   "items": [
     {
       "title": "Unpatched critical vulnerabilities in orjson",
-      "why": "It highlights serious security flaws discovered in a widely used Python JSON parsing library that engineers need to be aware of."
+      "why": "It highlights critical security flaws in a widely used Python JSON parsing library that engineers need to be aware of."
     },
     {
-      "title": "Running local LLMs like Qwen inside Datasette",
-      "why": "It demonstrates practical local AI integration for data analysis workflows using new plugin tooling."
+      "title": "Inference in Netflix\u2019s Model Serving: From Classical ML to LLMs",
+      "why": "It offers valuable architectural insights into scaling machine learning and LLM inference in production systems."
     },
     {
-      "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
-      "why": "It offers valuable engineering insights into scaling and unifying modern machine learning infrastructure at enterprise level."
+      "title": "LLM UI Smells & How to Avoid Them",
+      "why": "It provides practical advice on identifying and eliminating common anti-patterns in AI-generated interfaces and text."
     },
     {
       "title": "Beyond API Compatibility: Measuring the Blast Radius of Library Changes",
-      "why": "It presents a sophisticated tooling approach to safely managing dependency updates and preventing breaking changes in large codebases."
+      "why": "It introduces tooling concepts that help developers safely assess the downstream impact of dependency and library updates."
     },
     {
-      "title": "Ontology-Driven Observability: Building an End-to-End Knowledge Graph at Netflix Scale",
-      "why": "It provides a blueprint for tackling complex system observability using knowledge graphs for massive distributed architectures."
+      "title": "Running local LLMs inside Datasette for custom apps",
+      "why": "It demonstrates a practical way to integrate local open-source models into everyday development workflows."
     }
   ]
 }
