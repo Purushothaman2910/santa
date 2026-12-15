@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-13T20:45:49Z",
+  "generatedAt": "2026-12-15T00:12:44Z",
   "items": [
     {
       "title": "Unpatched critical vulnerabilities in orjson",
-      "why": "It highlights critical security flaws in a widely used Python JSON parsing library that engineers need to be aware of."
+      "why": "Trail of Bits discovered unpatched critical security flaws in the widely used orjson JSON parsing library."
     },
     {
       "title": "Inference in Netflix\u2019s Model Serving: From Classical ML to LLMs",
-      "why": "It offers valuable architectural insights into scaling machine learning and LLM inference in production systems."
-    },
-    {
-      "title": "LLM UI Smells & How to Avoid Them",
-      "why": "It provides practical advice on identifying and eliminating common anti-patterns in AI-generated interfaces and text."
+      "why": "A valuable engineering deep dive into how Netflix evolved its architecture to handle large-scale LLM inference."
     },
     {
       "title": "Beyond API Compatibility: Measuring the Blast Radius of Library Changes",
-      "why": "It introduces tooling concepts that help developers safely assess the downstream impact of dependency and library updates."
+      "why": "Explores how to intelligently assess the downstream impact and risks of software library modifications."
     },
     {
-      "title": "Running local LLMs inside Datasette for custom apps",
-      "why": "It demonstrates a practical way to integrate local open-source models into everyday development workflows."
+      "title": "Running local LLMs like Qwen inside Datasette",
+      "why": "Demonstrates practical integration of local language models for data analysis and app building."
+    },
+    {
+      "title": "Ontology-Driven Observability: Building a Knowledge Graph at Netflix Scale",
+      "why": "Outlines advanced architecture patterns for managing observability and knowledge graphs in massive distributed systems."
     }
   ]
 }
