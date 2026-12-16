@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-15T00:12:44Z",
+  "generatedAt": "2026-12-16T16:36:52Z",
   "items": [
     {
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "why": "Trail of Bits discovered unpatched critical security flaws in the widely used orjson JSON parsing library."
+      "title": "Unpatched Critical Vulnerabilities in orjson",
+      "why": "Trail of Bits discovered unpatched critical vulnerabilities in the widely used orjson Python/C JSON parsing library."
     },
     {
-      "title": "Inference in Netflix\u2019s Model Serving: From Classical ML to LLMs",
-      "why": "A valuable engineering deep dive into how Netflix evolved its architecture to handle large-scale LLM inference."
+      "title": "Using Fly Sprites for Datasette Agent Sandboxing",
+      "why": "This post explores leveraging Fly Sprites 2.0 as a secure, sandboxed code execution environment for AI agent sessions."
     },
     {
-      "title": "Beyond API Compatibility: Measuring the Blast Radius of Library Changes",
-      "why": "Explores how to intelligently assess the downstream impact and risks of software library modifications."
+      "title": "Isolating, Observing, and Controlling AI Agents at Netflix",
+      "why": "Netflix shares practical patterns for sandboxing and observing autonomous AI agents without hurting developer velocity."
     },
     {
-      "title": "Running local LLMs like Qwen inside Datasette",
-      "why": "Demonstrates practical integration of local language models for data analysis and app building."
+      "title": "Beyond API Compatibility: Measuring Library Blast Radius",
+      "why": "An in-depth look at building internal tooling to map proposed library API changes directly to consumer code references."
     },
     {
-      "title": "Ontology-Driven Observability: Building a Knowledge Graph at Netflix Scale",
-      "why": "Outlines advanced architecture patterns for managing observability and knowledge graphs in massive distributed systems."
+      "title": "Running Local LLMs inside Datasette with Llama Server",
+      "why": "A practical walkthrough on embedding local language models directly into data applications to analyze data and build custom tools."
     }
   ]
 }
