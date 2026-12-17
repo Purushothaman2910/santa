@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-16T16:36:52Z",
+  "generatedAt": "2026-12-17T12:14:09Z",
   "items": [
     {
-      "title": "Unpatched Critical Vulnerabilities in orjson",
-      "why": "Trail of Bits discovered unpatched critical vulnerabilities in the widely used orjson Python/C JSON parsing library."
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "why": "Security advisory regarding severe flaws in a popular high-performance JSON library."
     },
     {
-      "title": "Using Fly Sprites for Datasette Agent Sandboxing",
-      "why": "This post explores leveraging Fly Sprites 2.0 as a secure, sandboxed code execution environment for AI agent sessions."
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "why": "New specialized security model capable of discovering complex zero-day vulnerabilities."
     },
     {
-      "title": "Isolating, Observing, and Controlling AI Agents at Netflix",
-      "why": "Netflix shares practical patterns for sandboxing and observing autonomous AI agents without hurting developer velocity."
+      "title": "Inference in Netflix\u2019s Model Serving: From Classical ML to LLMs",
+      "why": "Engineering insights into scaling modern LLM inference architectures in production."
     },
     {
-      "title": "Beyond API Compatibility: Measuring Library Blast Radius",
-      "why": "An in-depth look at building internal tooling to map proposed library API changes directly to consumer code references."
+      "title": "Beyond API Compatibility: Measuring the Blast Radius of Library Changes",
+      "why": "A practical tool and methodology for safely assessing the impact of dependency changes."
     },
     {
-      "title": "Running Local LLMs inside Datasette with Llama Server",
-      "why": "A practical walkthrough on embedding local language models directly into data applications to analyze data and build custom tools."
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent",
+      "why": "Practical implementation of secure, lightweight code sandboxing for AI agent workflows."
     }
   ]
 }
