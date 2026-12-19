@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-17T12:14:09Z",
+  "generatedAt": "2026-12-19T11:22:29Z",
   "items": [
     {
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "why": "Security advisory regarding severe flaws in a popular high-performance JSON library."
-    },
-    {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "why": "New specialized security model capable of discovering complex zero-day vulnerabilities."
+      "title": "Isolating, observing and controlling AI agents at Netflix",
+      "why": "It offers practical engineering insights into how to securely sandbox AI agents without hurting developer velocity."
     },
     {
       "title": "Inference in Netflix\u2019s Model Serving: From Classical ML to LLMs",
-      "why": "Engineering insights into scaling modern LLM inference architectures in production."
+      "why": "It outlines a unified architecture for scaling both classical machine learning models and modern LLMs using Triton and the Open Inference Protocol."
     },
     {
       "title": "Beyond API Compatibility: Measuring the Blast Radius of Library Changes",
-      "why": "A practical tool and methodology for safely assessing the impact of dependency changes."
+      "why": "It describes a novel tool to connect proposed API changes with actual usage in consumer repos, helping prevent breaking changes."
     },
     {
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent",
-      "why": "Practical implementation of secure, lightweight code sandboxing for AI agent workflows."
+      "title": "Using Fly Sprites for Datasette Agent Sandboxed Code Execution",
+      "why": "It highlights practical patterns for safely running generated code in sandboxed environments during agent workflows."
+    },
+    {
+      "title": "Mistral releases two new open-weight models",
+      "why": "It covers important developments in efficient, high-performance open-weight AI models competing at the frontier."
     }
   ]
 }
