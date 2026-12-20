@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-19T11:22:29Z",
+  "generatedAt": "2026-12-20T11:29:25Z",
   "items": [
     {
       "title": "Isolating, observing and controlling AI agents at Netflix",
-      "why": "It offers practical engineering insights into how to securely sandbox AI agents without hurting developer velocity."
+      "why": "It offers practical patterns for securely sandboxing and managing AI agents at enterprise scale."
     },
     {
       "title": "Inference in Netflix\u2019s Model Serving: From Classical ML to LLMs",
-      "why": "It outlines a unified architecture for scaling both classical machine learning models and modern LLMs using Triton and the Open Inference Protocol."
+      "why": "It outlines the architectural evolution required to unify classical ML and LLM serving using standard protocols."
     },
     {
-      "title": "Beyond API Compatibility: Measuring the Blast Radius of Library Changes",
-      "why": "It describes a novel tool to connect proposed API changes with actual usage in consumer repos, helping prevent breaking changes."
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent",
+      "why": "It provides a concrete implementation of secure remote code execution for autonomous AI agent workflows."
     },
     {
-      "title": "Using Fly Sprites for Datasette Agent Sandboxed Code Execution",
-      "why": "It highlights practical patterns for safely running generated code in sandboxed environments during agent workflows."
+      "title": "Refactoring tables in Datasette with 'extract columns'",
+      "why": "It highlights practical schema normalization techniques and tooling updates for SQLite-backed applications."
     },
     {
-      "title": "Mistral releases two new open-weight models",
-      "why": "It covers important developments in efficient, high-performance open-weight AI models competing at the frontier."
+      "title": "Generative Recommendation at Netflix with Semantic IDs",
+      "why": "It demonstrates how modern generative techniques are being applied to large-scale recommendation systems."
     }
   ]
 }
