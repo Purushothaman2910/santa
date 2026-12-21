@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-20T11:29:25Z",
+  "generatedAt": "2026-12-21T13:59:37Z",
   "items": [
     {
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent",
+      "why": "It offers practical insights into securely sandboxing AI agent sessions using Fly.io's latest infrastructure updates."
+    },
+    {
       "title": "Isolating, observing and controlling AI agents at Netflix",
-      "why": "It offers practical patterns for securely sandboxing and managing AI agents at enterprise scale."
+      "why": "It details production-tested architectural patterns for managing and securing autonomous AI agents at scale."
     },
     {
       "title": "Inference in Netflix\u2019s Model Serving: From Classical ML to LLMs",
-      "why": "It outlines the architectural evolution required to unify classical ML and LLM serving using standard protocols."
+      "why": "It provides a valuable systems engineering perspective on evolving model serving infrastructure to support modern LLMs."
     },
     {
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent",
-      "why": "It provides a concrete implementation of secure remote code execution for autonomous AI agent workflows."
+      "title": "The <datasette-lite> Web Component",
+      "why": "It demonstrates how to run complex data tooling entirely client-side using Pyodide and WebAssembly."
     },
     {
-      "title": "Refactoring tables in Datasette with 'extract columns'",
-      "why": "It highlights practical schema normalization techniques and tooling updates for SQLite-backed applications."
-    },
-    {
-      "title": "Generative Recommendation at Netflix with Semantic IDs",
-      "why": "It demonstrates how modern generative techniques are being applied to large-scale recommendation systems."
+      "title": "Refactoring tables in Datasette with \"extract columns\"",
+      "why": "It highlights practical schema refactoring techniques and SQLite utility callbacks useful for backend database management."
     }
   ]
 }
