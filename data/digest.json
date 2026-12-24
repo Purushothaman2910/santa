@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-21T13:59:37Z",
+  "generatedAt": "2026-12-24T13:04:41Z",
   "items": [
     {
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent",
-      "why": "It offers practical insights into securely sandboxing AI agent sessions using Fly.io's latest infrastructure updates."
+      "title": "Claude 5.6 Sonnet and Opus Release",
+      "why": "Anthropic's latest models represent significant performance jumps at competitive costs, impacting modern AI integration choices."
     },
     {
-      "title": "Isolating, observing and controlling AI agents at Netflix",
-      "why": "It details production-tested architectural patterns for managing and securing autonomous AI agents at scale."
+      "title": "Using OpenTelemetry Traces in Datasette to Fix Slow SQL",
+      "why": "Provides practical techniques for applying tracing and observability to diagnose performance bottlenecks in SQLite-backed web applications."
     },
     {
-      "title": "Inference in Netflix\u2019s Model Serving: From Classical ML to LLMs",
-      "why": "It provides a valuable systems engineering perspective on evolving model serving infrastructure to support modern LLMs."
+      "title": "Isolating, Observing, and Controlling AI Agents at Netflix",
+      "why": "Offers critical engineering insights into sandboxing autonomous agents securely without slowing down software development workflows."
     },
     {
-      "title": "The <datasette-lite> Web Component",
-      "why": "It demonstrates how to run complex data tooling entirely client-side using Pyodide and WebAssembly."
+      "title": "Fetching and Streaming User-Provided URLs with Safehttpx",
+      "why": "Addresses the security and architectural challenges of making safe, robust HTTP requests to external URLs from web applications."
     },
     {
-      "title": "Refactoring tables in Datasette with \"extract columns\"",
-      "why": "It highlights practical schema refactoring techniques and SQLite utility callbacks useful for backend database management."
+      "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
+      "why": "Details how large-scale infrastructure evolves to unify classical machine learning and modern LLM inference using standard protocols."
     }
   ]
 }
