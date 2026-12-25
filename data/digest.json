@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-24T13:04:41Z",
+  "generatedAt": "2026-12-25T12:56:33Z",
   "items": [
     {
-      "title": "Claude 5.6 Sonnet and Opus Release",
-      "why": "Anthropic's latest models represent significant performance jumps at competitive costs, impacting modern AI integration choices."
+      "title": "Anthropic Claude 5.6 Sonnet and Opus Release",
+      "why": "It highlights major capability upgrades in frontier LLMs at the same price points, reshaping performance benchmarks."
     },
     {
       "title": "Using OpenTelemetry Traces in Datasette to Fix Slow SQL",
-      "why": "Provides practical techniques for applying tracing and observability to diagnose performance bottlenecks in SQLite-backed web applications."
+      "why": "It offers practical, production-ready observability techniques for debugging performance bottlenecks in database-backed applications."
     },
     {
       "title": "Isolating, Observing, and Controlling AI Agents at Netflix",
-      "why": "Offers critical engineering insights into sandboxing autonomous agents securely without slowing down software development workflows."
+      "why": "It provides valuable engineering insights into sandboxing and securely managing autonomous AI agents at scale."
     },
     {
       "title": "Fetching and Streaming User-Provided URLs with Safehttpx",
-      "why": "Addresses the security and architectural challenges of making safe, robust HTTP requests to external URLs from web applications."
+      "why": "It tackles the notoriously tricky security problem of making safe, robust server-side HTTP requests to user-supplied URLs."
     },
     {
       "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
-      "why": "Details how large-scale infrastructure evolves to unify classical machine learning and modern LLM inference using standard protocols."
+      "why": "It outlines architectural patterns for evolving large-scale model serving infrastructure to handle modern LLMs efficiently."
     }
   ]
 }
