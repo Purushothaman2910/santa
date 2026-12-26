@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-25T12:56:33Z",
+  "generatedAt": "2026-12-26T12:17:07Z",
   "items": [
     {
-      "title": "Anthropic Claude 5.6 Sonnet and Opus Release",
-      "why": "It highlights major capability upgrades in frontier LLMs at the same price points, reshaping performance benchmarks."
+      "title": "Claude 5.6 Sonnet and Opus Released",
+      "why": "Anthropic's latest model releases bring major capability upgrades and top benchmark performance at competitive costs."
     },
     {
-      "title": "Using OpenTelemetry Traces in Datasette to Fix Slow SQL",
-      "why": "It offers practical, production-ready observability techniques for debugging performance bottlenecks in database-backed applications."
+      "title": "Cloudflare Reports 3,000% Jump in Cyberattack Calls Due to AI Hacking",
+      "why": "The surge in AI-powered hacking tools highlights an urgent need for software engineers to harden security posture against automated threats."
     },
     {
       "title": "Isolating, Observing, and Controlling AI Agents at Netflix",
-      "why": "It provides valuable engineering insights into sandboxing and securely managing autonomous AI agents at scale."
+      "why": "This engineering breakdown offers practical patterns for sandboxing and monitoring autonomous AI agents securely in production."
+    },
+    {
+      "title": "Cognition Brings AI Coding Agent Devin to iPhone and iPad",
+      "why": "Mobile accessibility for coding agents signals a shift in how developers can manage, review, and merge pull requests on the go."
     },
     {
       "title": "Fetching and Streaming User-Provided URLs with Safehttpx",
-      "why": "It tackles the notoriously tricky security problem of making safe, robust server-side HTTP requests to user-supplied URLs."
-    },
-    {
-      "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
-      "why": "It outlines architectural patterns for evolving large-scale model serving infrastructure to handle modern LLMs efficiently."
+      "why": "This practical research tackles the notoriously tricky engineering challenge of making secure server-side HTTP requests."
     }
   ]
 }
