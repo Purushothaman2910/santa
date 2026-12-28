@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-27T12:31:13Z",
+  "generatedAt": "2026-12-28T15:22:21Z",
   "items": [
     {
-      "title": "Endings and Beginnings: Armin Ronacher on Agentic Engineering",
-      "why": "It offers an insightful end-of-year industry reflection on the current state of coding agents and what developers should expect next."
+      "title": "State of Agentic Engineering and Future Outlook",
+      "why": "It offers an insightful end-of-year perspective on the trajectory of agentic coding tools and the challenges software engineers face next."
     },
     {
-      "title": "Claude 5.6 Sonnet and Opus Released",
-      "why": "Anthropic's latest model drop significantly shifts the capability and performance benchmark landscape for LLMs."
+      "title": "Anthropic Code Generation Growth at Scale",
+      "why": "It highlights the massive shift toward AI-generated code inside major tech organizations, rising from single digits to over 80%."
     },
     {
-      "title": "Inside Anthropic: AI Agents Run the Show",
-      "why": "It provides a fascinating look at how frontier labs are actually utilizing high volumes of autonomous agents in internal software engineering."
+      "title": "Claude 5.6 Release and Productivity Bottlenecks",
+      "why": "It details new frontier model capabilities while addressing real-world developer friction caused by guardrails and rule compliance."
     },
     {
-      "title": "Cloudflare Reports 3,000% Jump in Cyberattack Response Calls",
-      "why": "It highlights the immediate, surging impact of AI-powered hacking and automated vulnerability exploitation in production systems."
+      "title": "Isolating, Observing, and Controlling AI Agents at Netflix",
+      "why": "It provides valuable engineering patterns for safely sandboxing and managing AI agents in production environments."
     },
     {
-      "title": "Using OpenTelemetry Traces in Datasette to Fix Slow SQL",
-      "why": "It is a practical engineering walkthrough on integrating OpenTelemetry for performance debugging and database observability."
+      "title": "Using OpenTelemetry Traces to Fix Slow SQL",
+      "why": "It demonstrates a practical, hands-on approach to debugging and optimizing database performance using modern observability tooling."
     }
   ]
 }
