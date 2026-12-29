@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-28T15:22:21Z",
+  "generatedAt": "2026-12-29T14:24:37Z",
   "items": [
     {
-      "title": "State of Agentic Engineering and Future Outlook",
-      "why": "It offers an insightful end-of-year perspective on the trajectory of agentic coding tools and the challenges software engineers face next."
+      "title": "Endings and Beginnings by Armin Ronacher",
+      "why": "It offers a thoughtful year-end perspective on the current state of agentic engineering and its necessary future directions."
     },
     {
-      "title": "Anthropic Code Generation Growth at Scale",
-      "why": "It highlights the massive shift toward AI-generated code inside major tech organizations, rising from single digits to over 80%."
+      "title": "Anthropic Releases Claude 5.6 Sonnet and Opus",
+      "why": "These new models mark significant capability leaps and price-performance improvements for production AI workflows."
     },
     {
-      "title": "Claude 5.6 Release and Productivity Bottlenecks",
-      "why": "It details new frontier model capabilities while addressing real-world developer friction caused by guardrails and rule compliance."
+      "title": "Publishing Git repos with a static site generator",
+      "why": "It provides a clever, decentralized approach for developers to self-host public project documentation and repositories."
     },
     {
-      "title": "Isolating, Observing, and Controlling AI Agents at Netflix",
-      "why": "It provides valuable engineering patterns for safely sandboxing and managing AI agents in production environments."
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "why": "It addresses the notoriously tricky security and engineering challenges of making safe HTTP requests from web apps."
     },
     {
-      "title": "Using OpenTelemetry Traces to Fix Slow SQL",
-      "why": "It demonstrates a practical, hands-on approach to debugging and optimizing database performance using modern observability tooling."
+      "title": "AI\u2019s Impact on Software Engineering Security",
+      "why": "It highlights how shifting developer tooling is creating new attack surfaces and increasing the demand for security defense."
     }
   ]
 }
