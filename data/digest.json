@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-30T13:31:23Z",
+  "generatedAt": "2026-12-31T13:46:56Z",
   "items": [
     {
-      "title": "Claude 5.6 Sonnet and Opus Release",
-      "why": "Anthropic's latest models introduce major capability upgrades while keeping previous pricing tiers, marking an important shift in available frontier AI performance."
+      "title": "Claude 5.6 Sonnet and Opus Released",
+      "why": "Anthropic's latest models bring major capability upgrades and top benchmark performance at competitive pricing."
     },
     {
-      "title": "Anthropic's Code Generation Milestone",
-      "why": "Boris Cherny highlights a massive paradigm shift where AI coding assistants now write over 80 percent of merged code at Anthropic."
+      "title": "Armin Ronacher on the State of Agentic Engineering",
+      "why": "A thoughtful year-end review on how agentic coding is evolving and what challenges developers still face."
     },
     {
-      "title": "Armin Ronacher on Agentic Engineering",
-      "why": "This end-of-year review offers valuable, critical perspectives on the current limitations and necessary next steps for software development agents."
+      "title": "Anthropic Code Contribution Shift",
+      "why": "Boris Cherny highlights that the vast majority of code at Anthropic is now written by AI, signaling a massive shift in engineering workflows."
+    },
+    {
+      "title": "Datasette Video Advent Calendar Retrospective",
+      "why": "Simon Willison reflects on a month of shipping ecosystem improvements, offering great insights into modern tool development."
     },
     {
       "title": "Isolating, Observing, and Controlling AI Agents at Netflix",
-      "why": "Netflix shares practical engineering patterns for sandboxing and monitoring autonomous agents safely without sacrificing developer velocity."
-    },
-    {
-      "title": "From Nine Hours to One: Netflix Machine Learning Pipelines",
-      "why": "This deep dive details how Netflix rearchitected its heavy catalog ML processing pipeline to drastically cut down execution times."
+      "why": "A deep dive into how Netflix successfully sandboxes AI agents without sacrificing developer velocity."
     }
   ]
 }
