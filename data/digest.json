@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-31T13:46:56Z",
+  "generatedAt": "2027-01-01T14:22:15Z",
   "items": [
     {
-      "title": "Claude 5.6 Sonnet and Opus Released",
-      "why": "Anthropic's latest models bring major capability upgrades and top benchmark performance at competitive pricing."
+      "title": "Unkernel: A Real Linux Kernel Compiled to WebAssembly",
+      "why": "It's an innovative systems engineering project exploring the execution of a complete Linux kernel inside WebAssembly."
     },
     {
-      "title": "Armin Ronacher on the State of Agentic Engineering",
-      "why": "A thoughtful year-end review on how agentic coding is evolving and what challenges developers still face."
+      "title": "Anthropic Releases Claude Sonnet 5.6 and Opus 5.6",
+      "why": "These new frontier models offer major capability upgrades and top-tier intelligence at competitive task costs."
     },
     {
-      "title": "Anthropic Code Contribution Shift",
-      "why": "Boris Cherny highlights that the vast majority of code at Anthropic is now written by AI, signaling a massive shift in engineering workflows."
+      "title": "Armin Ronacher on the Current State of Agentic Engineering",
+      "why": "It provides a thoughtful end-of-year reflection on agent-driven software development and what the industry needs next."
     },
     {
-      "title": "Datasette Video Advent Calendar Retrospective",
-      "why": "Simon Willison reflects on a month of shipping ecosystem improvements, offering great insights into modern tool development."
+      "title": "From Nine Hours to One at Netflix: Rethinking ML Pipelines",
+      "why": "A deep dive into optimizing large-scale machine learning workflows by identifying and eliminating pipeline bottlenecks."
     },
     {
-      "title": "Isolating, Observing, and Controlling AI Agents at Netflix",
-      "why": "A deep dive into how Netflix successfully sandboxes AI agents without sacrificing developer velocity."
+      "title": "Publishing Git Repositories with Static Site Generators",
+      "why": "A practical walkthrough on migrating public project hosting away from third-party platforms to simple static sites."
     }
   ]
 }
