@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2027-01-01T14:22:15Z",
+  "generatedAt": "2027-01-02T12:54:15Z",
   "items": [
     {
-      "title": "Unkernel: A Real Linux Kernel Compiled to WebAssembly",
-      "why": "It's an innovative systems engineering project exploring the execution of a complete Linux kernel inside WebAssembly."
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "why": "It provides a crucial high-level review of how AI agents and LLMs have profoundly transformed the practical reality of software development."
     },
     {
-      "title": "Anthropic Releases Claude Sonnet 5.6 and Opus 5.6",
-      "why": "These new frontier models offer major capability upgrades and top-tier intelligence at competitive task costs."
+      "title": "Endings and Beginnings",
+      "why": "Armin Ronacher shares insightful concerns and perspectives on the current state of agentic engineering that every modern developer should consider."
     },
     {
-      "title": "Armin Ronacher on the Current State of Agentic Engineering",
-      "why": "It provides a thoughtful end-of-year reflection on agent-driven software development and what the industry needs next."
+      "title": "Claude 5.6 Sonnet and Opus Released",
+      "why": "Staying updated on frontier model releases like Claude 5.6 helps engineers understand shifts in capabilities, benchmarks, and coding assistant performance."
     },
     {
-      "title": "From Nine Hours to One at Netflix: Rethinking ML Pipelines",
-      "why": "A deep dive into optimizing large-scale machine learning workflows by identifying and eliminating pipeline bottlenecks."
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "why": "It offers valuable engineering insights into solving the surprisingly complex security challenges of making user-initiated HTTP requests in web applications."
     },
     {
-      "title": "Publishing Git Repositories with Static Site Generators",
-      "why": "A practical walkthrough on migrating public project hosting away from third-party platforms to simple static sites."
+      "title": "From Nine Hours to One: Rethinking Netflix ML Pipelines",
+      "why": "This deep-dive architectural case study demonstrates practical strategies for optimizing massive machine learning and media processing pipelines."
     }
   ]
 }
